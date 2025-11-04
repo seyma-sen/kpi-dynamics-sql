@@ -1,0 +1,8 @@
+agent_id,team,tenure_months,training_cross_skill,kpi_aht_target,kpi_weight_aht
+12,Sales,22,1,300,0.5
+18,Finance,16,0,280,0.6
+23,ADSL,8,0,320,0.7
+27,Sales,12,0,300,0.7
+35,Tech,6,0,380,0.7
+41,ADSL,18,1,320,0.6
+44,TV,10,0,360,0.7
